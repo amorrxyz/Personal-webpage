@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>My Styled Personal Web Page</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ffe6f0;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: #ff66b2;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+#main-title{
+    color: white;
+}
+
+nav{
+    background-color: #ff99cc;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: black;
+}
+
+main{
+    padding: 20px;
+}
+
+.card{
+    background-color: white;
+    border: 2px solid pink;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+}
+
+.card h2{
+    color: #ff3399;
+}
+
+img{
+    width: 250px;
+    border-radius: 10px;
+    border: 3px solid pink;
+}
+
+button{
+    background-color: #ff66b2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+input, textarea{
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+footer{
+    background-color: #ff66b2;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header id="home">
+    <h1 id="main-title">Khenlee's Personal Web Page</h1>
+    <p>Welcome to my styled personal website.</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#skills">Skills</a>
+    <a href="#music">Music</a>
+    <a href="#feedback">Feedback</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="about" class="card">
+    <h2>About Me</h2>
+    <p>Hello! I am KHENEE ARGONSOLA a BSIT student who is eager to learn html, css, and moree. I enjoy creating simple and creative web pages.</p>
+
+    <img src="morty.jpg"
+         alt="Profile Picture">
+</section>
+
+<section id="skills" class="card">
+    <h2>My Skills</h2>
+
+    <ul>
+        <li>HTML Coding</li>
+        <li>CSS Styling</li>
+        <li>Computer Troubleshooting</li>
+        <li>Microsoft Office</li>
+    </ul>
+
+    <button>Learn More</button>
+</section>
+
+<section id="music" class="card">
+    <h2>My Favorite Music</h2>
+
+    <audio controls>
+        <source src="A$AP Rocky - STAY HERE 4 LIFE.mp3">
+        Your browser does not support audio.
+    </audio>
+
+    <p>Add your favorite MP3 file and rename it to music.mp3.</p>
+</section>
+
+<section id="feedback" class="card">
+    <h2>Feedback Form</h2>
+
+    <form>
+        <label>Name:</label><br>
+        <input type="text"><br><br>
+
+        <label>Comments:</label><br>
+        <textarea rows="5"></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<section id="contact" class="card">
+    <h2>Contact Information</h2>
+
+    <p>Email: khenleeargonsola23@gmail.com</p>
+    <p>Phone: 09658636832</p>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 My Styled Personal Web Page</p>
+</footer>
+
+</body>
+</html>
